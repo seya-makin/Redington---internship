@@ -1,30 +1,37 @@
-Receipt Extractor :
-This project is an automated tool designed to extract key information from PDF receipts and documents and organize them into a structured format for easy viewing.
+# Receipt Extractor
 
-How it works :
+An automated tool designed to extract key information from PDF receipts and documents and organize them into a structured format for easy viewing and expense tracking.
 
-The application uses a combination of Python libraries and AI to process documents. It takes a PDF file as input, reads the contents using OCR and PDF parsing, and then uses the Gemini API to understand and categorize the data. The results are displayed in a clean 6x6 grid layout on a web interface.
+### How it works
+The application uses a combination of Python libraries and AI to process documents. It takes a PDF file as input, reads the contents using OCR and PDF parsing, and then leverages the Gemini API to understand and categorize the data. The extracted results are displayed in a clean 6x6 grid layout on a web interface.
 
-Features :
+### Features
+* **Multi-Format Parsing:** Uses `PyMuPDF` and `pdfplumber` to handle different types of PDF structures and embedded text.
+* **AI-Powered Extraction:** Leverages `google-generativeai` (Gemini) to identify dates, amounts, and merchants with high accuracy.
+* **Web Interface:** Built with `Flask` and `Flask-CORS` to provide a simple, responsive user experience.
+* **Cloud Ready:** Specifically designed to run in environments like Google Colab using local tunneling for the web server.
 
-Multi Format Parsing uses PyMuPDF and pdfplumber to handle different types of PDF structures
+### Technical Stack
+* **Language:** Python
+* **Web Framework:** Flask
+* **AI Model:** Google Gemini Pro
+* **Document Processing:** PyMuPDF, pdfplumber, Tesseract OCR
 
-AI Powered Extraction leverages google generativeai to identify dates amounts and merchants accurately
+### Setup & Installation
 
-Web Interface built with Flask and Flask-CORS to provide a simple user experience
+1. **Prerequisites:**
+   * A Google Gemini API Key.
+   * Python 3.x environment.
 
-Cloud Ready designed to run in environments like Google Colab with local tunneling
+2. **Install Required Packages:**
+   ```bash
+   pip install flask flask-cors PyMuPDF pdfplumber google-generativeai
 
-Technical Stack :
+3. ### Running the Application
+  * **Open the notebook** in Google Colab or your local environment.
+  * **Input your Gemini API key** when prompted.
+  * **Once the script is running**, it will provide a public URL.
+  * **Click the URL** to access the web interface where you can upload your PDF files to see the extraction in real-time.
 
-Language Python
-
-Web Framework Flask
-
-AI Model Google Gemini
-
-Document Processing PyMuPDF pdfplumber Tesseract OCR
-
-Setup :
-
-To run this notebook you will need a Google Gemini API key. Once the notebook is running it will provide a public URL where you can upload your PDF files to see the extraction in real time.
+---
+*Developed as a tool for automated financial document management.*
